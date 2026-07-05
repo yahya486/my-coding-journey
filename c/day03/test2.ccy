@@ -1,0 +1,13 @@
+#include <stdio.h>
+int main() 
+{
+int password = 2356;
+if (password == 1234)
+{
+printf("access grantes");
+}
+else 
+{
+printf("access denied");
+}
+}
