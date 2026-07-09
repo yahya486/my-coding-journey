@@ -10,6 +10,7 @@ Structure: C fundamentals → Python → security-focused projects.
 - [x] Day 2 - calculations, char arrays, real strings
 - [x] Day 3 - if/else, conditionals, comparison logic
 - [x] Day 4 - while loop, for loop, infinite loop debugging
+- [x] Day 5 - functions, parameters, return values
 
 ### Python
 - [ ] Day 1 - coming soon
