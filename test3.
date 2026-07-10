@@ -1,0 +1,17 @@
+#include <stdio.h>
+int max(int a, int b)
+{
+if a > b
+{
+return a;
+}
+if else 
+{
+return b;
+}
+int main(void)
+{
+printf("Max of 12 and 7 is %d\n", result);
+printf("Max of 3 and 9 is %d\n", result);
+}
+
